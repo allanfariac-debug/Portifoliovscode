@@ -8,7 +8,7 @@
   --color-bg-glass: rgba(10, 10, 11, 0.78);
 
   /* Cores destaque */
-  --color-accent: #00e9cf;
+  --color-accent: #006de9;
   --color-accent-hover: #D4fa84;
   --color-accent-border: rgba(198, 243, 107, 0.35);
   --color-accent-glow: rgba(198, 243, 107, 0.18);
@@ -20,7 +20,7 @@
   --color-text-inverse: #0a0a0b;
 
   /* Bordas Site */
-  --color-border: rgb(145 128 128);;
+  --color-border: rgb(0 0 0);;
   --color-border-strong: rgba(255, 255, 255, 0.16);
 
   /* Espaçamentos & Geometria */
@@ -36,7 +36,7 @@
   --radius-full: 9999px;
 
   /* Sombras & Elevação */
-  --shadow-card: 0 20px 45px -20px rgba(0, 0, 0, 0.75);
+  --shadow-card: 0 20px 45px -20px rgba(255, 0, 0, 0.75);
   --shadow-glow: 0 0 40px -10px rgba(255, 0, 0, 0.3)
 
   /* Transições */
@@ -224,7 +224,7 @@ address {
 .info {
   padding-block: clamp(4rem, 8vw, 7rem);
   border-bottom: 1px solid var(--color-border);
-  background: radial-gradient(circle at 80% 25%, #00e9cf, transparent 30%);
+  background: radial-gradient(circle at 80% 25%, #0515ff, transparent 30%);
 }
 
 .info-grid {
